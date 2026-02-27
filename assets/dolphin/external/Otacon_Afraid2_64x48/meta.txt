@@ -1,0 +1,14 @@
+Filetype: Flipper Animation
+Version: 1
+
+Width: 48
+Height: 64
+Passive frames: 8
+Active frames: 5
+Frames order: 0 1 0 1 1 0 1 0 1 2 2 2 2
+Active cycles: 1
+Frame rate: 5
+Duration: 120
+Active cooldown: 1
+
+Bubble slots: 0

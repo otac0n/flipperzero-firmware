@@ -1,226 +1,93 @@
 Filetype: Flipper Animation Manifest
 Version: 1
 
-Name: L1_Waves_128x50
-Min butthurt: 0
-Max butthurt: 5
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Laptop_128x51
-Min butthurt: 0
-Max butthurt: 7
-Min level: 1
-Max level: 1
-Weight: 3
-
-Name: L1_Sleep_128x64
-Min butthurt: 0
-Max butthurt: 10
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Recording_128x51
-Min butthurt: 0
-Max butthurt: 8
-Min level: 1
-Max level: 1
-Weight: 3
-
-Name: L1_Furippa1_128x64
-Min butthurt: 0
-Max butthurt: 6
-Min level: 1
-Max level: 1
-Weight: 3
-
-Name: L1_Read_books_128x64
-Min butthurt: 0
-Max butthurt: 8
-Min level: 1
-Max level: 1
-Weight: 3
-
-Name: L1_Cry_128x64
-Min butthurt: 8
-Max butthurt: 13
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Boxing_128x64
+Name: Otacon_Angry_64x48
 Min butthurt: 10
-Max butthurt: 13
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Mad_fist_128x64
-Min butthurt: 9
-Max butthurt: 13
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Mods_128x64
-Min butthurt: 0
-Max butthurt: 9
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Painting_128x64
-Min butthurt: 0
-Max butthurt: 7
-Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Leaving_sad_128x64
-Min butthurt: 14
 Max butthurt: 14
 Min level: 1
-Max level: 3
-Weight: 3
+Max level: 30
+Weight: 9
 
-Name: L1_Senpai_128x64
+Name: Otacon_Laughing_64x48
 Min butthurt: 0
-Max butthurt: 5
+Max butthurt: 7
 Min level: 1
-Max level: 3
-Weight: 3
+Max level: 30
+Weight: 5
 
-Name: L1_Kaiju_128x64
+Name: Otacon_Afraid1_64x48
 Min butthurt: 0
-Max butthurt: 10
+Max butthurt: 14
 Min level: 1
-Max level: 3
-Weight: 3
+Max level: 20
+Weight: 1
 
-Name: L1_My_dude_128x64
+Name: Otacon_Afraid2_64x48
 Min butthurt: 0
-Max butthurt: 8
+Max butthurt: 14
 Min level: 1
-Max level: 3
-Weight: 3
+Max level: 10
+Weight: 1
 
-Name: L2_Wake_up_128x64
+Name: Otacon_Embarassed_64x48
+Min butthurt: 1
+Max butthurt: 11
+Min level: 1
+Max level: 30
+Weight: 1
+
+Name: Otacon_AnalyzingGestureBack_64x48
 Min butthurt: 0
-Max butthurt: 12
-Min level: 2
-Max level: 3
+Max butthurt: 7
+Min level: 1
+Max level: 30
 Weight: 3
 
-Name: L2_Furippa2_128x64
+Name: Otacon_AnalyzingWink_64x48
 Min butthurt: 0
 Max butthurt: 6
-Min level: 2
-Max level: 2
-Weight: 3
-
-Name: L2_Hacking_pc_128x64
-Min butthurt: 0
-Max butthurt: 8
-Min level: 2
-Max level: 2
-Weight: 3
-
-Name: L2_Soldering_128x64
-Min butthurt: 0
-Max butthurt: 10
-Min level: 2
-Max level: 2
-Weight: 3
-
-Name: L2_Dj_128x64
-Min butthurt: 0
-Max butthurt: 8
-Min level: 2
-Max level: 3
-Weight: 3
-
-Name: L3_Furippa3_128x64
-Min butthurt: 0
-Max butthurt: 6
-Min level: 3
-Max level: 3
-Weight: 3
-
-Name: L3_Hijack_radio_128x64
-Min butthurt: 0
-Max butthurt: 8
-Min level: 3
-Max level: 3
-Weight: 3
-
-Name: L3_Lab_research_128x54
-Min butthurt: 0
-Max butthurt: 10
-Min level: 3
-Max level: 3
-Weight: 3
-
-Name: L1_Sad_song_128x64
-Min butthurt: 8
-Max butthurt: 13
 Min level: 1
-Max level: 3
+Max level: 30
 Weight: 3
 
-Name: L2_Coding_in_the_shell_128x64
+Name: Otacon_AnalyzingThumbsUp_64x48
+Min butthurt: 0
+Max butthurt: 3
+Min level: 1
+Max level: 30
+Weight: 5
+
+Name: Otacon_AnalyzingShrug_64x48
 Min butthurt: 0
 Max butthurt: 12
-Min level: 2
-Max level: 3
+Min level: 1
+Max level: 25
 Weight: 3
 
-Name: L2_Secret_door_128x64
+Name: Otacon_AnalyzingLecturing_64x48
 Min butthurt: 0
 Max butthurt: 12
-Min level: 2
-Max level: 3
-Weight: 3
-
-Name: L3_Freedom_2_dolphins_128x64
-Min butthurt: 0
-Max butthurt: 12
-Min level: 3
-Max level: 3
-Weight: 3
-
-Name: L1_Akira_128x64
-Min butthurt: 0
-Max butthurt: 8
 Min level: 1
-Max level: 3
-Weight: 3
+Max level: 30
+Weight: 5
 
-Name: L3_Intruder_alert_128x64
+Name: Otacon_AnalyzingEncouraging_64x48
 Min butthurt: 0
-Max butthurt: 12
-Min level: 3
-Max level: 3
-Weight: 3
-
-Name: L1_Procrastinating_128x64
-Min butthurt: 0
-Max butthurt: 8
+Max butthurt: 7
 Min level: 1
-Max level: 3
-Weight: 3
-
-Name: L1_Showtime_128x64
-Min butthurt: 0
-Max butthurt: 10
-Min level: 1
-Max level: 3
+Max level: 30
 Weight: 4
 
-Name: L1_Doom_128x64
-Min butthurt: 0
-Max butthurt: 13
+Name: Otacon_AnalyzingDiscouraged_64x48
+Min butthurt: 5
+Max butthurt: 12
 Min level: 1
-Max level: 3
-Weight: 4
+Max level: 15
+Weight: 3
+
+Name: Otacon_AnalyzingAnnoyed_64x48
+Min butthurt: 7
+Max butthurt: 14
+Min level: 1
+Max level: 30
+Weight: 7
